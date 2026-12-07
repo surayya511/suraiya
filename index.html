@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SURAIYA | Modern Fashion</title>
+<meta name="description" content="SURAIYA – elegant clothing and footwear for women and men. Shop the new 2026 collection.">
+<meta name="theme-color" content="#09050e">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header"><div class="container nav-container">
+<a href="index.html" class="logo">SURAIYA</a>
+<nav class="navbar">
+<a href="index.html" class="active">Home</a>
+<a href="shop.html">Shop</a>
+<a href="category.html">Categories</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions">
+<a href="shop.html" class="search-icon" title="Search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+<a href="cart.html" class="cart-icon" title="Shopping Cart" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="cart-count">0</span></a>
+</div>
+</div></header>
+
+<!-- HERO -->
+<section class="hero">
+<img src="images/hero.png" alt="SURAIYA Fashion Collection" class="hero-image">
+<div class="hero-overlay"><div class="hero-buttons">
+<a href="shop.html" class="hero-btn hero-btn-primary">SHOP NOW</a>
+<a href="category.html" class="hero-btn hero-btn-outline">EXPLORE COLLECTION</a>
+</div></div>
+</section>
+
+<!-- SCROLLING STRIP -->
+<div class="marquee"><div class="marquee-track">
+<span>NEW COLLECTION 2026</span><span>FREE DELIVERY ON ORDERS OVER PKR 10,000</span><span>EASY 7-DAY RETURNS</span><span>PREMIUM FABRICS</span>
+<span>NEW COLLECTION 2026</span><span>FREE DELIVERY ON ORDERS OVER PKR 10,000</span><span>EASY 7-DAY RETURNS</span><span>PREMIUM FABRICS</span>
+</div></div>
+
+<!-- SHOP BY CATEGORY -->
+<section class="categories-section"><div class="container">
+<div class="section-heading"><span>EXPLORE</span><h2>Shop By Category</h2><p>Discover carefully selected styles made for every mood and moment.</p></div>
+<div class="category-grid">
+
+<a href="category.html#women" class="category-card"><div class="category-image-wrapper">
+<img src="images/product1.jpg" alt="Women's Fashion" class="category-blur" loading="lazy">
+<img src="images/product1.jpg" alt="Women's Fashion" class="category-main-image" loading="lazy">
+<div class="category-overlay"></div>
+<div class="category-content"><span>01</span><h3>Women</h3><p>Elegant &amp; modern styles</p><div class="category-link">Explore Collection →</div></div>
+</div></a>
+
+<a href="category.html#men" class="category-card"><div class="category-image-wrapper">
+<img src="images/product3.jpg" alt="Men's Fashion" class="category-blur" loading="lazy">
+<img src="images/product3.jpg" alt="Men's Fashion" class="category-main-image" loading="lazy">
+<div class="category-overlay"></div>
+<div class="category-content"><span>02</span><h3>Men</h3><p>Classic &amp; contemporary looks</p><div class="category-link">Explore Collection →</div></div>
+</div></a>
+
+<a href="category.html#shoes" class="category-card"><div class="category-image-wrapper">
+<img src="images/product5.jpg" alt="Fashion Shoes" class="category-blur" loading="lazy">
+<img src="images/product5.jpg" alt="Fashion Shoes" class="category-main-image" loading="lazy">
+<div class="category-overlay"></div>
+<div class="category-content"><span>03</span><h3>Shoes</h3><p>Step into your statement style</p><div class="category-link">Explore Collection →</div></div>
+</div></a>
+
+</div></div></section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured-section"><div class="container">
+<div class="section-heading"><span>OUR SELECTION</span><h2>Featured Products</h2><p>Explore some of our most loved pieces.</p></div>
+<div class="product-grid">
+
+<div class="product-card"><div class="product-image"><img src="images/product1.jpg" alt="Elegant Dress" loading="lazy"><span class="product-label">NEW</span></div>
+<div class="product-info"><h3>Elegant Dress</h3><p class="product-category">Women</p>
+<div class="product-bottom"><span class="product-price">PKR 5,999</span><button onclick="addProductToCart(1)" class="add-cart-btn">Add to Cart</button></div></div></div>
+
+<div class="product-card"><div class="product-image"><img src="images/product2.jpg" alt="Midnight Fashion Set" loading="lazy"><span class="product-label">TRENDING</span></div>
+<div class="product-info"><h3>Midnight Fashion Set</h3><p class="product-category">Women</p>
+<div class="product-bottom"><span class="product-price">PKR 6,499</span><button onclick="addProductToCart(2)" class="add-cart-btn">Add to Cart</button></div></div></div>
+
+<div class="product-card"><div class="product-image"><img src="images/product3.jpg" alt="Classic Men's Outfit" loading="lazy"><span class="product-label">NEW</span></div>
+<div class="product-info"><h3>Classic Outfit</h3><p class="product-category">Men</p>
+<div class="product-bottom"><span class="product-price">PKR 6,499</span><button onclick="addProductToCart(3)" class="add-cart-btn">Add to Cart</button></div></div></div>
+
+<div class="product-card"><div class="product-image"><img src="images/product4.jpg" alt="Luxury Jacket" loading="lazy"><span class="product-label">PREMIUM</span></div>
+<div class="product-info"><h3>Luxury Jacket</h3><p class="product-category">Men</p>
+<div class="product-bottom"><span class="product-price">PKR 8,999</span><button onclick="addProductToCart(4)" class="add-cart-btn">Add to Cart</button></div></div></div>
+
+</div>
+<div class="view-all-container"><a href="shop.html" class="view-all-btn">VIEW ALL PRODUCTS</a></div>
+</div></section>
+
+<!-- PROMOTION -->
+<section class="promotion-section"><div class="container"><div class="promotion-box"><div class="promotion-content">
+<span>THE SURAIYA EDIT</span>
+<h2>Style That Speaks<br>For You</h2>
+<p>Discover modern fashion designed to make every moment feel special.</p>
+<a href="shop.html" class="promotion-btn">SHOP THE COLLECTION</a>
+</div></div></div></section>
+
+<!-- FEATURES -->
+<section class="features-section"><div class="container"><div class="features-grid">
+<div class="feature-box"><div class="feature-icon">✦</div><h3>Premium Quality</h3><p>Carefully selected products made for modern fashion lovers.</p></div>
+<div class="feature-box"><div class="feature-icon">♡</div><h3>Modern Style</h3><p>Contemporary designs created to keep your wardrobe fresh.</p></div>
+<div class="feature-box"><div class="feature-icon">✓</div><h3>Easy Shopping</h3><p>Browse, select and shop your favorite products with ease.</p></div>
+<div class="feature-box"><div class="feature-icon">↗</div><h3>Fast Experience</h3><p>A simple and smooth online shopping experience.</p></div>
+</div></div></section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section"><div class="container"><div class="newsletter-box">
+<div class="newsletter-content"><span>STAY UPDATED</span><h2>Join The SURAIYA World</h2><p>Get updates about new collections, exclusive styles and special offers.</p></div>
+<form class="newsletter-form"><input type="email" placeholder="Enter your email address" aria-label="Email address" required><button type="submit">SUBSCRIBE</button></form>
+</div></div></section>
+
+<!-- FOOTER -->
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div class="footer-about"><h2>SURAIYA</h2><p>Modern fashion for confident individuals. Discover styles that reflect who you are.</p></div>
+<div class="footer-links"><h3>Quick Links</h3><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="category.html">Categories</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div class="footer-links"><h3>Categories</h3><a href="category.html#women">Women</a><a href="category.html#men">Men</a><a href="category.html#shoes">Shoes</a></div>
+<div class="footer-contact"><h3>Contact</h3><p>Quetta, Pakistan</p><p>suraiya@example.com</p></div>
+</div>
+<div class="footer-bottom"><p>© 2026 SURAIYA. All Rights Reserved.</p><div class="footer-social"><span>Instagram</span><span>Facebook</span><span>Pinterest</span></div></div>
+</div></footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

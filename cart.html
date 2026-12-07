@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | SURAIYA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        SURAIYA
+    </div>
+
+
+    <nav class="navbar">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="shop.html">
+            Shop
+        </a>
+
+        <a href="category.html">
+            Categories
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <div class="header-icons">
+
+        <a href="#" class="search-icon">
+            🔍
+        </a>
+
+        <a href="cart.html" class="cart-icon">
+
+            🛍
+
+            <span id="cart-count">
+                0
+            </span>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- CART HERO -->
+
+<section class="shop-hero cart-hero">
+
+    <div class="shop-hero-content">
+
+        <p>
+            SURAIYA SHOPPING BAG
+        </p>
+
+        <h1>
+            Your Cart
+        </h1>
+
+        <span>
+            Review your selected pieces before checkout.
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- CART -->
+
+<section class="cart-section">
+
+
+    <div class="cart-container">
+
+
+        <!-- CART PRODUCTS -->
+
+        <div class="cart-products-area">
+
+            <div class="cart-title">
+
+                <p>
+                    YOUR SELECTION
+                </p>
+
+                <h2>
+                    Shopping Bag
+                </h2>
+
+            </div>
+
+
+            <div id="cart-items">
+
+                <!-- JavaScript will put products here -->
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CART SUMMARY -->
+
+        <div class="cart-summary">
+
+            <p class="summary-small">
+                ORDER SUMMARY
+            </p>
+
+            <h2>
+                Summary
+            </h2>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cart-total">
+                    PKR 0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Delivery
+                </span>
+
+                <strong>
+                    FREE
+                </strong>
+
+            </div>
+
+
+            <div class="summary-divider">
+            </div>
+
+
+            <div class="summary-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cart-total-final">
+                    PKR 0
+                </strong>
+
+            </div>
+
+
+            <a
+                href="checkout.html"
+                class="checkout-btn">
+
+                PROCEED TO CHECKOUT
+
+            </a>
+
+
+            <a
+                href="shop.html"
+                class="continue-shopping-link">
+
+                ← Continue Shopping
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-brand">
+
+        <h2>
+            SURAIYA
+        </h2>
+
+        <p>
+            Fashion that defines you.
+        </p>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="shop.html">
+            Shop
+        </a>
+
+        <a href="category.html">
+            Categories
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 SURAIYA. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="js/cart.js"></script>
+
+
+<script>
+
+    // Keep final total synchronized
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        function() {
+
+            const totalElement =
+                document.getElementById("cart-total");
+
+            const finalTotal =
+                document.getElementById("cart-total-final");
+
+
+            if (totalElement && finalTotal) {
+
+                const observer =
+                    new MutationObserver(function() {
+
+                        finalTotal.textContent =
+                            totalElement.textContent;
+
+                    });
+
+
+                observer.observe(
+                    totalElement,
+                    {
+                        childList: true,
+                        characterData: true,
+                        subtree: true
+                    }
+                );
+
+
+                finalTotal.textContent =
+                    totalElement.textContent;
+
+            }
+
+        }
+
+    );
+
+</script>
+
+
+</body>
+
+</html>

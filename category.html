@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SURAIYA | Categories</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">SURAIYA</a>
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Shop
+            </a>
+
+            <a href="category.html" class="active">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="header-icons">
+
+            <a href="shop.html" title="Search">
+                <span>⌕</span>
+            </a>
+
+            <a href="cart.html" class="cart-icon" title="Cart">
+
+                <span>🛍</span>
+
+                <small id="cart-count">
+                    0
+                </small>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= PAGE HERO ================= -->
+
+    <section class="page-hero">
+
+        <p>
+            SURAIYA COLLECTION
+        </p>
+
+        <h1 id="category-title">
+            All Categories
+        </h1>
+
+    </section>
+
+
+
+    <!-- ================= CATEGORY NAVIGATION ================= -->
+
+    <section class="category-navigation">
+
+        <div class="category-nav-inner">
+
+            <a
+                href="category.html"
+                class="category-filter"
+                data-category="all">
+                ALL
+            </a>
+
+            <a
+                href="category.html#women"
+                class="category-filter"
+                data-category="women">
+                WOMEN
+            </a>
+
+            <a
+                href="category.html#men"
+                class="category-filter"
+                data-category="men">
+                MEN
+            </a>
+
+            <a
+                href="category.html#shoes"
+                class="category-filter"
+                data-category="shoes">
+                SHOES
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products-section category-products-section">
+
+        <div class="section-heading">
+
+            <p>
+                EXPLORE
+            </p>
+
+            <h2 id="products-heading">
+                Our Collection
+            </h2>
+
+            <span></span>
+
+        </div>
+
+
+        <!-- JavaScript will place products here -->
+
+        <div
+            class="product-grid"
+            id="category-products">
+
+        </div>
+
+
+        <!-- Empty message -->
+
+        <div
+            id="no-products"
+            style="display:none; text-align:center; padding:60px 20px;">
+
+            <h3>
+                No products found
+            </h3>
+
+            <p>
+                Please explore another category.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <div class="newsletter-content">
+
+            <p>
+                STAY IN STYLE
+            </p>
+
+            <h2>
+                Join The SURAIYA World
+            </h2>
+
+            <span>
+                Get updates about new collections,
+                exclusive offers and fashion inspiration.
+            </span>
+
+
+            <form onsubmit="subscribeUser(event)">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button type="submit">
+                    SUBSCRIBE
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <h2>
+                    SURAIYA
+                </h2>
+
+                <p>
+                    Fashion that lets you define
+                    your own style.
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">
+                        IG
+                    </a>
+
+                    <a href="#">
+                        FB
+                    </a>
+
+                    <a href="#">
+                        TK
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SHOP -->
+
+            <div class="footer-column">
+
+                <h3>
+                    SHOP
+                </h3>
+
+                <a href="shop.html">
+                    All Products
+                </a>
+
+                <a href="category.html#women">
+                    Women
+                </a>
+
+                <a href="category.html#men">
+                    Men
+                </a>
+
+                <a href="category.html#shoes">
+                    Shoes
+                </a>
+
+            </div>
+
+
+
+            <!-- COMPANY -->
+
+            <div class="footer-column">
+
+                <h3>
+                    COMPANY
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </div>
+
+
+
+            <!-- HELP -->
+
+            <div class="footer-column">
+
+                <h3>
+                    HELP
+                </h3>
+
+                <a href="#">
+                    Shipping
+                </a>
+
+                <a href="#">
+                    Returns
+                </a>
+
+                <a href="contact.html">
+                    Support
+                </a>
+
+                <a href="cart.html">
+                    My Cart
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 SURAIYA. All Rights Reserved.
+            </p>
+
+            <p>
+                Designed for University Project
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/products.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/cart.js"></script>
+
+
+    <!-- ================= CATEGORY FILTER ================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const productContainer =
+                document.getElementById("category-products");
+
+            const categoryTitle =
+                document.getElementById("category-title");
+
+            const productsHeading =
+                document.getElementById("products-heading");
+
+            const noProducts =
+                document.getElementById("no-products");
+
+            const filterButtons =
+                document.querySelectorAll(".category-filter");
+
+
+            function displayProducts() {
+
+                let selectedCategory =
+                    window.location.hash
+                        .replace("#", "")
+                        .toLowerCase();
+
+
+                if (
+                    selectedCategory !== "women" &&
+                    selectedCategory !== "men" &&
+                    selectedCategory !== "shoes"
+                ) {
+                    selectedCategory = "all";
+                }
+
+
+                /* =========================
+                   CATEGORY TITLES
+                   ========================= */
+
+                if (selectedCategory === "women") {
+
+                    categoryTitle.textContent =
+                        "Women's Collection";
+
+                    productsHeading.textContent =
+                        "Women";
+
+                }
+
+                else if (selectedCategory === "men") {
+
+                    categoryTitle.textContent =
+                        "Men's Collection";
+
+                    productsHeading.textContent =
+                        "Men";
+
+                }
+
+                else if (selectedCategory === "shoes") {
+
+                    categoryTitle.textContent =
+                        "Shoes Collection";
+
+                    productsHeading.textContent =
+                        "Shoes";
+
+                }
+
+                else {
+
+                    categoryTitle.textContent =
+                        "All Categories";
+
+                    productsHeading.textContent =
+                        "Our Collection";
+
+                }
+
+
+                /* =========================
+                   FILTER PRODUCTS
+                   ========================= */
+
+                let filteredProducts = products;
+
+
+                if (selectedCategory !== "all") {
+
+                    filteredProducts =
+                        products.filter(function (product) {
+
+                            return product.category
+                                .toLowerCase() === selectedCategory;
+
+                        });
+
+                }
+
+
+                /* =========================
+                   CLEAR PRODUCTS
+                   ========================= */
+
+                productContainer.innerHTML = "";
+
+
+                /* =========================
+                   NO PRODUCTS
+                   ========================= */
+
+                if (filteredProducts.length === 0) {
+
+                    noProducts.style.display = "block";
+
+                    return;
+
+                }
+
+                noProducts.style.display = "none";
+
+
+                /* =========================
+                   DISPLAY PRODUCTS
+                   ========================= */
+
+                filteredProducts.forEach(function (product) {
+
+                    const card =
+                        document.createElement("div");
+
+                    card.className = "product-card";
+
+
+                    card.innerHTML = `
+
+                        <div class="product-image">
+
+                            <img
+                                src="${product.image}"
+                                alt="${product.name}">
+
+                            <span class="product-label">
+                                ${product.label || "NEW"}
+                            </span>
+
+                            <a
+                                href="product.html?id=${product.id}"
+                                class="quick-view">
+                                VIEW
+                            </a>
+
+                        </div>
+
+
+                        <div class="product-info">
+
+                            <p>
+                                ${product.category.toUpperCase()}
+                            </p>
+
+                            <h3>
+                                ${product.name}
+                            </h3>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    ${formatPrice(product.price)}
+                                </strong>
+
+                                <button
+                                    class="add-cart"
+                                    onclick="addProductToCart(${product.id})">
+                                    +
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    `;
+
+
+                    productContainer.appendChild(card);
+
+                });
+
+
+                /* =========================
+                   ACTIVE FILTER
+                   ========================= */
+
+                filterButtons.forEach(function (button) {
+
+                    const buttonCategory =
+                        button.dataset.category;
+
+                    if (
+                        buttonCategory === selectedCategory
+                    ) {
+
+                        button.classList.add("active");
+
+                    }
+
+                    else {
+
+                        button.classList.remove("active");
+
+                    }
+
+                });
+
+            }
+
+
+            /* Run when page opens */
+
+            displayProducts();
+
+
+            /* Run when #women / #men / #shoes changes */
+
+            window.addEventListener(
+                "hashchange",
+                displayProducts
+            );
+
+        });
+
+    </script>
+
+</body>
+
+</html>
