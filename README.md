@@ -143,31 +143,31 @@ All eight products are defined in `products.js`:
 
 The hero banner presents the brand with the headline "Define Your Own Style", two call-to-action buttons (*Shop Now* and *Explore Collection*) and the scrolling announcement strip below it.
 
-(images/home-hero.png)
+![Home page hero](images/screenshots/home-hero.png)
 
 ### Figure 2: Shop By Category section
 
 Three category cards (Women, Men and Shoes) lead visitors into the matching part of the collection. The cart icon in the header shows the number of items currently in the cart.
 
-(images/home-categories.png)
+![Shop By Category section](images/screenshots/home-categories.png)
 
 ### Figure 3: Shop page
 
 The shop page presents the collection with the *Shop Our Collection* banner and the All, Women, Men and Shoes filter buttons above the product cards.
 
-(images/shop.png)
+![Shop page](images/screenshots/shop.png)
 
 ### Figure 4: Category page (Women's Collection)
 
 The category page shows the selected collection, here *Women's Collection*, with the active filter highlighted and product cards carrying NEW, TRENDING and PREMIUM labels.
 
-(images/category-women.png)
+![Category page showing the Women's Collection](images/screenshots/category-women.png)
 
 ### Figure 5: Contact page
 
 The contact page lists the email, phone, location and working hours, followed by the message form.
 
-(images/contact.png)
+![Contact page](images/screenshots/contact.png)
 
 > **Note:** Figures 3 to 5 also show parts of the header and filter buttons that are not yet fully styled. These are documented in [Section 12](#12-known-issues-and-limitations).
 
